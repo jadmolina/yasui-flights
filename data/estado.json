@@ -1,27 +1,27 @@
 {
- "ultima_corrida": "2026-12-07T09:57:13+00:00",
- "segundos": 100,
- "tarifas": 3301,
- "ofertas": 32,
- "personas": 16,
+ "ultima_corrida": "2026-12-07T23:52:46+00:00",
+ "segundos": 158,
+ "tarifas": 3449,
+ "ofertas": 37,
+ "personas": 17,
  "suscriptores": {
   "modo": "supabase",
   "clave": "secreta (sb_secret)",
-  "filas": 17,
+  "filas": 18,
   "de_baja": 1,
   "sin_destinos": 0,
   "sin_email": 0,
-  "personas": 16
+  "personas": 17
  },
  "emails": {
-  "pendientes": 0,
-  "enviados": 0
+  "pendientes": 7,
+  "enviados": 7
  },
  "fuentes": [
   {
    "nombre": "Aviasales",
    "ok": true,
-   "n": 3299,
+   "n": 3445,
    "detalle": ""
   },
   {
