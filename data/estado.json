@@ -1,8 +1,8 @@
 {
- "ultima_corrida": "2026-12-18T06:45:22+00:00",
- "segundos": 117,
- "tarifas": 3244,
- "ofertas": 50,
+ "ultima_corrida": "2026-12-18T14:01:27+00:00",
+ "segundos": 145,
+ "tarifas": 3247,
+ "ofertas": 51,
  "personas": 17,
  "suscriptores": {
   "modo": "supabase",
@@ -14,14 +14,14 @@
   "personas": 17
  },
  "emails": {
-  "pendientes": 8,
-  "enviados": 8
+  "pendientes": 5,
+  "enviados": 5
  },
  "fuentes": [
   {
    "nombre": "Aviasales",
    "ok": true,
-   "n": 3243,
+   "n": 3246,
    "detalle": ""
   },
   {
