@@ -1,7 +1,7 @@
 {
- "ultima_corrida": "2027-01-02T01:17:59+00:00",
- "segundos": 117,
- "tarifas": 2883,
+ "ultima_corrida": "2027-01-02T07:51:31+00:00",
+ "segundos": 255,
+ "tarifas": 2870,
  "ofertas": 37,
  "personas": 17,
  "suscriptores": {
@@ -21,7 +21,7 @@
   {
    "nombre": "Aviasales",
    "ok": true,
-   "n": 2877,
+   "n": 2864,
    "detalle": ""
   },
   {
